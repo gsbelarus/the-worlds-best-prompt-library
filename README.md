@@ -1,5 +1,7 @@
 # The World's Best Prompt Library
 
+The library is free and open. If you find a bug or have an idea for an improvement, feel free to open an issue or submit a pull request.
+
 ## Sailing
 
 ### Rolex Middle Sea Race
